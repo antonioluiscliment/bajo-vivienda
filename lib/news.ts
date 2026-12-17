@@ -378,6 +378,57 @@ export const NEWS: NewsItem[] = [
       },
     },
   },
+  {
+    slug: "cierre-espacio-norte-urbanizacion-nueva-condomina",
+    date: "2026-12-17",
+    sourceName: "La Opinión de Murcia / Cadena Ser",
+    sourceUrl:
+      "https://www.laopiniondemurcia.es/murcia/2026/12/17/conciertos-espacio-norte-terminaran-definitivamente-137601473.html",
+    mapQuery: "38.045277,-1.151204",
+    mapZoom: 14,
+    content: {
+      es: {
+        title:
+          "Espacio Norte cerrará el 31 de julio de 2027 para dar paso a la urbanización residencial de Nueva Condomina",
+        excerpt:
+          "La Junta de Compensación y la promotora del recinto de conciertos fijan el calendario de cierre y desmontaje, mientras las obras de urbanización, con 27,5 millones de inversión, mantienen su finalización a principios de 2028.",
+        body: [
+          "El recinto de conciertos Espacio Norte, situado junto a Nueva Condomina, pondrá fin a su actividad el 31 de julio de 2027. Así lo han acordado la empresa promotora del recinto y la Junta de Compensación de Nueva Condomina, que han establecido además el 31 de agosto de 2027 como fecha límite para retirar todas las estructuras, instalaciones y equipamientos. La promotora asumirá el coste del desmontaje y la limpieza de las zonas utilizadas, y adelantará la retirada de los elementos que ocupan parte de una parcela destinada a jardines para que puedan ejecutarse los trabajos previstos en ella.",
+          "Según la Junta de Compensación, el cierre permitirá continuar las obras de urbanización y busca que los usos de la zona puedan convivir con las viviendas ya construidas y con las que se levantarán en los próximos años. Hasta esa fecha, la promotora colaborará con los responsables técnicos de las obras para facilitar el acceso de la maquinaria y se establecerán medidas de seguridad durante los conciertos pendientes y los partidos del Real Murcia.",
+          "La urbanización de Nueva Condomina, iniciada en junio de 2026 con una inversión de 27,5 millones de euros y un plazo de 18 meses, avanza según lo previsto, con finalización a principios de 2028: viales, redes de saneamiento y servicios, conexiones eléctricas, espacios públicos y zonas verdes. En paralelo, el desarrollo residencial toma forma: MPC Group ya ha iniciado su promoción, Iberdrola Inmobiliaria comenzará la suya próximamente, y Realia y Vía Célere preparan sus proyectos. En conjunto se movilizan unas 800 viviendas en distintas fases, sobre un ámbito de más de 2,1 millones de m² con capacidad para hasta 4.000 viviendas y cerca de 500.000 m² reservados para espacios libres y equipamientos.",
+        ],
+        relationTitle: "¿Qué relación tiene con el Sector ZP-Pn5?",
+        relationBody:
+          "El cierre de Espacio Norte despeja el último obstáculo para que la urbanización de Nueva Condomina, al Norte de la A-7 y al Noreste del Sector ZP-Pn5, se complete en plazo, y confirma la vocación residencial de este ámbito: hasta 4.000 viviendas, de las que unas 800 ya están en marcha con promotoras como MPC Group, Iberdrola Inmobiliaria, Realia y Vía Célere. El impulso de las obras favorece el desarrollo residencial de la zona y acentúa la centralidad del Sector respecto al centro urbano de Murcia: el Sector pasa a quedar rodeado de tejido urbano consolidado y en consolidación, con una creciente población residente en su entorno inmediato que constituye una demanda natural para los usos terciarios, de servicios y comerciales previstos, sin perder su acceso directo a las autovías A-7 y A-30.",
+        mapCaption:
+          "Entorno de Nueva Condomina, al Norte de la A-7 y al Noreste del Sector ZP-Pn5, donde Espacio Norte cerrará en 2027 para dar continuidad a las obras de urbanización y a las nuevas promociones residenciales.",
+        relatedLinks: [
+          { label: "Entorno comercial", href: "/entorno" },
+          { label: "Usos e inversión", href: "/inversion" },
+        ],
+      },
+      en: {
+        title:
+          "Espacio Norte to close on 31 July 2027, making way for Nueva Condomina's residential development",
+        excerpt:
+          "The Junta de Compensación and the concert venue's promoter set the timetable for its closure and dismantling, while the €27.5 million urbanisation works remain on track for completion in early 2028.",
+        body: [
+          "The Espacio Norte concert venue, next to Nueva Condomina, will end its activity on 31 July 2027. The venue's promoter and the Nueva Condomina Junta de Compensación have agreed this date and set 31 August 2027 as the deadline for removing all structures, installations and equipment. The promoter will bear the cost of dismantling and of cleaning the areas used, and will bring forward the removal of elements occupying part of a plot zoned for gardens so that planned works can proceed there.",
+          "According to the Junta de Compensación, the closure will allow the urbanisation works to continue and responds to the need to make the area's uses compatible with existing homes and those planned for the coming years. Until then, the promoter will work with the project's technical team to ease machinery access, and safety measures will be put in place during the remaining concerts and Real Murcia matches.",
+          "Nueva Condomina's urbanisation, begun in June 2026 with a €27.5 million investment and an 18-month timeline, is progressing as planned towards completion in early 2028: roads, drainage and utility networks, electrical connections, public spaces and green areas. In parallel, residential development is taking shape: MPC Group has already started its scheme, Iberdrola Inmobiliaria will begin its own shortly, and Realia and Vía Célere are preparing their projects. Together they account for some 800 homes at various stages, within an area of more than 2.1 million m² with capacity for up to 4,000 homes and close to 500,000 m² reserved for open spaces and public facilities.",
+        ],
+        relationTitle: "How does this relate to Sector ZP-Pn5?",
+        relationBody:
+          "Espacio Norte's closure removes the last obstacle to completing, on schedule, the urbanisation of Nueva Condomina, north of the A-7 and northeast of Sector ZP-Pn5, and confirms the area's residential role: up to 4,000 homes, some 800 of them already under way with developers such as MPC Group, Iberdrola Inmobiliaria, Realia and Vía Célere. The momentum of the works supports the area's residential growth and heightens the Sector's central position relative to Murcia's city centre: the Sector is becoming surrounded by established and emerging urban fabric, with a growing resident population close by that provides natural demand for its planned tertiary, service and retail uses, while keeping direct access to the A-7 and A-30 motorways.",
+        mapCaption:
+          "Surroundings of Nueva Condomina, north of the A-7 and northeast of Sector ZP-Pn5, where Espacio Norte will close in 2027 to make way for the urbanisation works and new housing developments.",
+        relatedLinks: [
+          { label: "Retail surroundings", href: "/entorno" },
+          { label: "Uses & investment", href: "/inversion" },
+        ],
+      },
+    },
+  },
 ];
 
 export function getNewsSorted(): NewsItem[] {
